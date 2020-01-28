@@ -1,1 +1,1 @@
-# Diese WIKI wurde aufgelassen. Siehe [Korrostop4.0-DE Wiki](https://github.com/easymetal/Korrostop4.0-DE).
+# Wechseln Sie zu [Korrostop4.0-DE Wiki](https://github.com/easymetal/Korrostop4.0-DE).
